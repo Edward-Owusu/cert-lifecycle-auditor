@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Certificate Lifecycle Readiness Auditor: auditing TLS certificate inventories for shrinking certificate lifetimes"
+version: 0.1.0
+date-released: 2027-01-01
+license: MIT
+repository-code: "https://github.com/Edward-Owusu/cert-lifecycle-auditor"
+authors:
+  - family-names: Owusu
+    given-names: Edward
+    orcid: "https://orcid.org/0009-0002-8422-912X"
+keywords:
+  - TLS certificates
+  - certificate lifecycle management
+  - PKI
+  - IT audit
+  - CA/Browser Forum
+  - cryptography

@@ -1,8 +1,12 @@
 # Certificate Lifecycle Readiness Auditor
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25866718.svg)](https://doi.org/10.5281/zenodo.25866718)
+[![Live app](https://img.shields.io/badge/app-cert--lifecycle--auditor.streamlit.app-0F766E)](https://cert-lifecycle-auditor.streamlit.app)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 **A free tool that audits an organization's TLS certificate inventory and shows how ready it is for shrinking certificate lifetimes.** It finds expired and expiring certificates, weak keys and signatures, certificates with no owner, and public certificates still renewed by hand.
 
-**Live app:** _add your Streamlit link here_
+**Live app:** https://cert-lifecycle-auditor.streamlit.app
 
 ## Why this exists
 
@@ -53,6 +57,10 @@ Run the tests with `python tests/test_app.py`.
 
 - CA/Browser Forum Ballot SC-081v3 - https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/
 - NIST SP 1800-16, *Securing Web Transactions: TLS Server Certificate Management* - https://doi.org/10.6028/NIST.SP.1800-16
+
+## How to cite
+
+Owusu, E. (2027). *Certificate Lifecycle Readiness Auditor: auditing TLS certificate inventories for shrinking certificate lifetimes* (Version 0.1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25866718
 
 ## Author
 

@@ -4,6 +4,8 @@ title: "Certificate Lifecycle Readiness Auditor: auditing TLS certificate invent
 version: 0.1.0
 date-released: 2027-01-01
 license: MIT
+doi: 10.5281/zenodo.25866718
+url: "https://cert-lifecycle-auditor.streamlit.app"
 repository-code: "https://github.com/Edward-Owusu/cert-lifecycle-auditor"
 authors:
   - family-names: Owusu
